@@ -1,6 +1,6 @@
 # Sistema de gestión de biblioteca
 
-Proyecto final de Python de la 1ª evaluación. Es un programa de consola para llevar los libros y los socios de una biblioteca, hecho con clases, funciones y ficheros txt.
+Proyecto final de Python de la 1ª evaluación. Es un programa de consola para llevar los libros y los socios de una biblioteca, hecho con clases, funciones y ficheros txt que se leen y se guardan con la librería `csv` de Python.
 
 ## Cómo ejecutarlo
 
@@ -23,10 +23,10 @@ errores/
 main.py                 programa principal y menú
 libros.txt              100 libros
 socios.txt              15 socios
-log.txt                 se crea solo al prestar o devolver
+log.txt                 se crea solo al usar el programa
 ```
 
-Cada línea de los txt es un libro o un socio con los campos separados por punto y coma. Si el último campo está vacío el libro está libre o el socio no tiene libro.
+Cada línea de los txt es un libro o un socio con los campos separados por punto y coma. Si el último campo está vacío el libro está libre o el socio no tiene libro. Para leerlos se usa `csv.reader` y para guardarlos `csv.writer`, los dos con `delimiter=";"`. Así si un título lleva un punto y coma la librería lo pone entre comillas y no se rompe el fichero.
 
 ## Menú
 
@@ -56,7 +56,7 @@ Los préstamos, las devoluciones, los préstamos que fallan y las altas se apunt
 
 ## Ramas
 
-Se ha trabajado en la rama `dev` con una rama `feature/...` para cada parte (estructura, excepción, datos, carga de datos, menú, listados, buscar, préstamos, altas, guardar y log). Al acabar se junta todo en `main` con un pull request.
+Se ha trabajado en la rama `dev` con una rama `feature/...` para cada parte (estructura, excepción, datos, carga de datos, menú, listados, buscar, préstamos, altas, guardar, log y csv). Al acabar se junta todo en `main` con un pull request.
 
 ## Autor
 
